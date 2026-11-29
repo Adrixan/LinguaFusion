@@ -37,7 +37,7 @@ npm run build
 ## Quality checks
 
 ```sh
-npm run lint        # ESLint, zero warnings allowed
+npm run lint        # Oxlint (type-aware), zero warnings allowed
 npm run typecheck   # tsc --noEmit
 npm test            # Vitest: data integrity, game rules, persistence
 npm run build && npm run test:e2e   # Playwright against the production build
@@ -65,7 +65,7 @@ No installed dependency runs an install script (Vite 8 no longer pulls in `esbui
 
 `npm run audit` (`scripts/audit.mjs`) fails on every npm advisory except those accepted in `audit-exceptions.json`. The only accepted exception is GHSA-gcqx-w48m-w2h4 (deepmerge prototype poisoning, no fixed release), reached only at build time through `vite-plugin-pwa` > `workbox-build`; accepted by the owner on 2026-10-28.
 
-Two dependencies stay one major behind on purpose: `typescript` on 6.x, because `typescript-eslint` 8 supports only TypeScript below 6.1, and `@types/node` on 24.x, matching the Node.js LTS line used in CI and `engines`.
+`@types/node` stays on 24.x on purpose, matching the Node.js LTS line used in CI and `engines`. Linting runs on Oxlint with `oxlint-tsgolint` (type-aware rules on typescript-go), which lets TypeScript stay on the latest major; `typescript-eslint` 8 supports only TypeScript below 6.1.
 
 For deployment, serve `dist/` over HTTPS and add the CSP from the generated `dist/index.html` as an HTTP response header at the hosting layer. The HTML meta policy is a fallback; response headers provide stronger enforcement.
 
