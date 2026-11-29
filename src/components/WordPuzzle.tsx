@@ -16,6 +16,8 @@ function WordPuzzle({ element, onSolve, onSkip, wrongAttempts, onWrongGuess }: W
   const inputRef = useRef<HTMLInputElement>(null);
   const inputId = useId();
 
+  // Letters are counted per code point on purpose (German names only, no emoji or combining marks).
+  // oxlint-disable-next-line typescript/no-misused-spread
   const letterCount = [...element.name].length;
 
   const handleSubmit = (event: FormEvent) => {

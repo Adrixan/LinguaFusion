@@ -140,11 +140,11 @@ function CollectionGraph({ unlockedElements }: CollectionGraphProps) {
     if (saved) {
       try {
         const viewport = JSON.parse(saved) as { x: number; y: number; zoom: number };
-        instance.setViewport(viewport);
+        void instance.setViewport(viewport);
         return;
       } catch { /* Fall back to the basics if the session value is invalid. */ }
     }
-    instance.fitView({ nodes: BASIC_ELEMENT_IDS.map(id => ({ id })), maxZoom: 1.2, padding: 0.5 });
+    void instance.fitView({ nodes: BASIC_ELEMENT_IDS.map(id => ({ id })), maxZoom: 1.2, padding: 0.5 });
   }, []);
 
   const onMoveEnd = useCallback((_: unknown, viewport: { x: number; y: number; zoom: number }) => {
