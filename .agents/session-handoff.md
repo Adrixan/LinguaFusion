@@ -1,5 +1,10 @@
 # Session handoff: LinguaFusion production-readiness
 
+## 2026-12-05 weekly security update (repo-security-scanner)
+- npm `minimatch` 11.0.9 -> 11.0.10 (GHSA-3924-r96c-gp9w, low, build time only via `vite-plugin-pwa` > `workbox-build`): `overrides.minimatch` minimum `^11.0.3` -> `^11.0.10`; lockfile changed only for minimatch. `glob` override untouched.
+- Verified: lint 0, typecheck, 67 unit, build, E2E 24/24 (2 workers, load about 7), `npm run audit` (accepted deepmerge exception only), osv-scanner no issues. Commit `f572930`, merge `cba5d8b` on `main`, pushed; no deploy command exists. Report: `~/sync/ai/security-scan/2026-12-05/LinguaFusion.md`.
+- `linguafusion-android` main has `web/` at `3b91698` (the TypeScript 7 bump reported on 2026-11-29 is done), so that to-do entry was removed. Needs Peter: nothing.
+
 ## 2026-11-29 TypeScript 7 and Oxlint (branch `chore/ts7-oxlint`, aspiration "Upgrade projects on an older TypeScript")
 - `typescript` ^6.0.3 -> ^7.0.2. ESLint 10, `@eslint/js`, `@typescript-eslint/*`, `eslint-plugin-react-hooks`, `eslint-plugin-react-refresh`, `globals` and `eslint.config.js` replaced by `oxlint` ^1.95.0 and `oxlint-tsgolint` ^7.0.2009 with `.oxlintrc.json` (type-aware): typescript-eslint 8.74 still supports only TypeScript below 6.1, and TypeScript 7 no longer ships the JS compiler API it needs.
 - Rule set: every rule the old config enabled (from `eslint --print-config`: eslint recommended, typescript-eslint recommended, react-hooks 7 recommended including the React Compiler rules, react-refresh `only-export-components`), same severities, plus Oxlint's `correctness` category as errors. No Oxlint equivalent: `no-octal` (legacy octal literals are syntax errors in ES modules anyway), `react-hooks/config` and `react-hooks/gating` (React Compiler configuration checks; the project does not run the compiler). Planted violations (TS2322, conditional `useState`) are reported.
