@@ -23,11 +23,11 @@ const CollectionGraph = lazy(() => import('./components/CollectionGraph'));
 type Tab = 'combine' | 'collection' | 'review' | 'badges' | 'stats';
 
 const TABS: { id: Tab; label: (unlocked: number, earned: number) => string }[] = [
-  { id: 'combine', label: () => '⚗️ Kombination' },
-  { id: 'collection', label: unlocked => `📦 Sammlung (${unlocked}/${elements.length})` },
-  { id: 'review', label: () => '📚 Wiederholen' },
-  { id: 'badges', label: (_, earned) => `🏅 Abzeichen (${earned}/${badges.length})` },
-  { id: 'stats', label: () => '📊 Statistiken' },
+  { id: 'combine', label: () => 'Kombination' },
+  { id: 'collection', label: unlocked => `Sammlung (${unlocked}/${elements.length})` },
+  { id: 'review', label: () => 'Wiederholen' },
+  { id: 'badges', label: (_, earned) => `Abzeichen (${earned}/${badges.length})` },
+  { id: 'stats', label: () => 'Statistiken' },
 ];
 
 const TOAST_MS = 4000;
@@ -206,7 +206,7 @@ function App() {
       {lastSolved && gameState.tutorialDismissed && (
         <Modal ariaLabel="Richtig" onClose={game.dismissSolved} className="celebration-content">
           <div className="celebration-icon" aria-hidden="true">{lastSolved.symbol}</div>
-          <h2>🎉 Richtig!</h2>
+          <h2>Richtig!</h2>
           <p>Das Element ist: <strong>{lastSolved.name}</strong></p>
           <p style={{ color: 'var(--success)', marginTop: '1rem' }}>Neues Element freigeschaltet!</p>
           <button className="combine-btn" onClick={game.dismissSolved}>Weiter</button>

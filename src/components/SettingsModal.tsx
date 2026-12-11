@@ -18,7 +18,7 @@ function SettingsModal({ onClose, onExport, onImport, onReset, showHints, onTogg
   return (
     <Modal ariaLabel="Einstellungen" onClose={onClose}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem' }}>
-          <h2>⚙️ Einstellungen</h2>
+          <h2>Einstellungen</h2>
           <button
             onClick={onClose}
             aria-label="Schließen"
@@ -29,9 +29,9 @@ function SettingsModal({ onClose, onExport, onImport, onReset, showHints, onTogg
         </div>
 
         <div className="settings-section">
-          <h3>🎮 Spieloptionen</h3>
+          <h3>Spieloptionen</h3>
           <label style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0.5rem 0', cursor: 'pointer' }}>
-            <span>💡 Hinweise anzeigen</span>
+            <span>Hinweise anzeigen</span>
             <input
               type="checkbox"
               checked={showHints}
@@ -45,37 +45,36 @@ function SettingsModal({ onClose, onExport, onImport, onReset, showHints, onTogg
         </div>
 
         <div className="settings-section">
-          <h3>📁 Spielstand</h3>
+          <h3>Spielstand</h3>
           <button className="settings-btn" onClick={onExport}>
-            💾 Exportieren
+            Exportieren
           </button>
           <button className="settings-btn" onClick={onImport}>
-            📂 Importieren
+            Importieren
           </button>
         </div>
 
         <div className="settings-section">
-          <h3>📚 Tutorial</h3>
+          <h3>Tutorial</h3>
           <button className="settings-btn" onClick={() => { onClose(); onReplayTutorial(); }}>Tutorial erneut ansehen</button>
         </div>
 
         <div className="settings-section">
-          <h3>🔄 Zurücksetzen</h3>
+          <h3>Zurücksetzen</h3>
           <button 
             className="settings-btn" 
             onClick={handleReset}
             style={{ background: 'var(--error)', color: 'white' }}
           >
-            🗑️ Alles zurücksetzen
+            Alles zurücksetzen
           </button>
         </div>
 
         <div className="settings-section">
-          <h3>ℹ️ Über das Spiel</h3>
+          <h3>Über das Spiel</h3>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>
             LinguaFusion v{__APP_VERSION__}<br/>
-            Ein Element-Kombinationsspiel<br/>
-            Made with ❤️
+            Ein Element-Kombinationsspiel
           </p>
         </div>
     </Modal>

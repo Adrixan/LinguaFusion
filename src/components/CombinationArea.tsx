@@ -102,7 +102,7 @@ function CombinationArea({
       {selectedElements.length === 2 && (
         <div style={{ textAlign: 'center' }}>
           <button type="button" className="combine-btn" onClick={onCombine}>
-            ✨ Kombiniere!
+            Kombiniere!
           </button>
         </div>
       )}

@@ -28,7 +28,7 @@ function VocabularyReview({ gameState, onReview }: VocabularyReviewProps) {
   return (
     <section className="review-panel" aria-labelledby="review-heading">
       <div className="review-intro">
-        <h2 id="review-heading">📚 Wortschatz wiederholen</h2>
+        <h2 id="review-heading">Wortschatz wiederholen</h2>
         <p>Festige bereits gelernte Wörter mit kurzen Abrufübungen. Die nächste Wiederholung wird automatisch geplant.</p>
       </div>
       {due.length === 0 ? (
