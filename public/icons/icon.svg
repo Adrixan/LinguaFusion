@@ -1,30 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#1A1A2E"/>
-      <stop offset="100%" style="stop-color:#2D1B4E"/>
-    </linearGradient>
-    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#F4A261"/>
-      <stop offset="100%" style="stop-color:#E76F51"/>
-    </linearGradient>
-  </defs>
-  <!-- Background rounded square -->
-  <rect width="512" height="512" fill="url(#bg)"/>
-  <!-- Decorative ring -->
-  <circle cx="256" cy="256" r="172" fill="none" stroke="#0f3460" stroke-width="4" opacity="0.6"/>
-  <circle cx="256" cy="256" r="158" fill="none" stroke="#F4A261" stroke-width="1.5" opacity="0.3"/>
-  <!-- LF letters -->
-  <text x="256" y="300"
-        font-family="Georgia, serif" 
-         font-size="180"
-        font-weight="bold"
-        text-anchor="middle" 
-        fill="url(#gold)"
-        letter-spacing="-10">LF</text>
-  <!-- Small decorative dots at corners of ring -->
-  <circle cx="256" cy="98" r="6" fill="#F4A261" opacity="0.7"/>
-  <circle cx="256" cy="414" r="6" fill="#F4A261" opacity="0.7"/>
-  <circle cx="98" cy="256" r="6" fill="#F4A261" opacity="0.7"/>
-  <circle cx="414" cy="256" r="6" fill="#F4A261" opacity="0.7"/>
+  <!-- LinguaFusion: "LF" in Digital Fern on Void Charcoal (Prof. Aufner shell). Letters stay inside the maskable safe zone. -->
+  <rect width="512" height="512" fill="#121212"/>
+  <g fill="#4ADE80">
+    <rect x="116" y="136" width="56" height="240"/>
+    <rect x="116" y="320" width="120" height="56"/>
+    <rect x="276" y="136" width="56" height="240"/>
+    <rect x="276" y="136" width="120" height="56"/>
+    <rect x="276" y="232" width="96" height="52"/>
+  </g>
 </svg>

@@ -83,4 +83,4 @@ For deployment, serve `dist/` over HTTPS and add the CSP from the generated `dis
 - Commercial use of code and content is reserved to Peter Aufner (contact: https://prof.aufner.org).
 - Contributions are accepted only with a written agreement that lets Peter Aufner license them commercially.
 - Code licence PolyForm Noncommercial 1.0.0 since 2026-11-07 (Peter): only Peter may use it commercially; versions published before that date stay available under AGPL-3.0 to those who received them.
-- Third-party parts keep their own licences: React, React Flow and dagre (MIT), and the fonts Cinzel and Nunito (SIL OFL 1.1, texts in `public/fonts/`).
+- Third-party parts keep their own licences: React, React Flow and dagre (MIT), the fonts Inter and Space Grotesk (SIL OFL 1.1, texts in `public/fonts/`), and the header icons from Lucide (ISC).

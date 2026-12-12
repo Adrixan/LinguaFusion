@@ -1,3 +1,5 @@
+import { FolderOpenIcon, SaveIcon, SettingsIcon } from './Icons';
+
 interface HeaderProps {
   progress: number;
   onSettingsClick: () => void;
@@ -5,6 +7,7 @@ interface HeaderProps {
   onImportClick: () => void;
 }
 
+// Each button's name is its label text; on narrow screens the label is visually hidden and only the icon shows.
 function Header({ progress, onSettingsClick, onExportClick, onImportClick }: HeaderProps) {
   return (
     <header className="header">
@@ -17,31 +20,19 @@ function Header({ progress, onSettingsClick, onExportClick, onImportClick }: Hea
           {progress}% entdeckt
         </span>
       </div>
-      
+
       <div className="header-actions">
-        <button 
-          className="icon-btn" 
-          onClick={onExportClick}
-          title="Exportieren"
-          aria-label="Spielstand exportieren"
-        >
-          💾
+        <button type="button" className="icon-btn" onClick={onExportClick}>
+          <SaveIcon />
+          <span className="icon-btn-label">Exportieren</span>
         </button>
-        <button 
-          className="icon-btn" 
-          onClick={onImportClick}
-          title="Importieren"
-          aria-label="Spielstand importieren"
-        >
-          📂
+        <button type="button" className="icon-btn" onClick={onImportClick}>
+          <FolderOpenIcon />
+          <span className="icon-btn-label">Importieren</span>
         </button>
-        <button 
-          className="icon-btn" 
-          onClick={onSettingsClick}
-          title="Einstellungen"
-          aria-label="Einstellungen öffnen"
-        >
-          ⚙️
+        <button type="button" className="icon-btn" onClick={onSettingsClick}>
+          <SettingsIcon />
+          <span className="icon-btn-label">Einstellungen</span>
         </button>
       </div>
     </header>

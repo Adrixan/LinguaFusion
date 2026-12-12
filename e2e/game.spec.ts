@@ -270,7 +270,7 @@ test('all tabs render and the collection loads lazily without console errors', a
 
 test.describe('native modal dialog', () => {
   const openSettings = async (page: Page) => {
-    const opener = page.getByRole('button', { name: 'Einstellungen öffnen' });
+    const opener = page.getByRole('button', { name: 'Einstellungen', exact: true });
     await opener.focus();
     await page.keyboard.press('Enter');
     const dialog = page.getByRole('dialog', { name: 'Einstellungen' });
