@@ -50,7 +50,7 @@ function StatsDisplay({ gameState, totalElements, onReset }: StatsDisplayProps) 
       </div>
 
       <div className="card" style={{ marginTop: '1.5rem' }}>
-        <h3>📊 Detaillierte Statistiken</h3>
+        <h3>Detaillierte Statistiken</h3>
         
         <div style={{ marginTop: '1rem' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.5rem' }}>
@@ -106,7 +106,7 @@ function StatsDisplay({ gameState, totalElements, onReset }: StatsDisplayProps) 
           fontWeight: 'bold'
         }}
       >
-        🗑️ Spiel zurücksetzen
+        Spiel zurücksetzen
       </button>
     </div>
   );

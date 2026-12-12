@@ -34,7 +34,7 @@ function WordPuzzle({ element, onSolve, onSkip, wrongAttempts, onWrongGuess }: W
 
   return (
     <div className="pending-discovery">
-      <h2>✨ Neue Entdeckung!</h2>
+      <h2>Neue Entdeckung!</h2>
       <div className="element-symbol" style={{ fontSize: '4rem', margin: '1rem 0' }} aria-hidden="true">
         {element.symbol}
       </div>
@@ -52,7 +52,7 @@ function WordPuzzle({ element, onSolve, onSkip, wrongAttempts, onWrongGuess }: W
         </p>
 
         <div className="hint-text" id={`${inputId}-hint`}>
-          <p>💡 Hinweis: {element.hint}</p>
+          <p>Hinweis: {element.hint}</p>
         </div>
 
         <form className="guess-input" onSubmit={handleSubmit}>

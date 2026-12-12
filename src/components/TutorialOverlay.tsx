@@ -54,7 +54,7 @@ function TutorialOverlay({ onComplete, onDismiss }: TutorialOverlayProps) {
   return (
     <Modal ariaLabel="Tutorial" onClose={handleSkip}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem' }}>
-          <h2>📚 Tutorial</h2>
+          <h2>Tutorial</h2>
           <button
             onClick={handleSkip}
             aria-label="Tutorial überspringen"
