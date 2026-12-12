@@ -21,11 +21,11 @@ interface CollectionGraphProps {
 }
 
 const CATEGORY_COLORS: Record<ElementCategory, string> = {
-  basic: '#F4A261',
+  basic: '#4ADE80',
   nature: '#4CAF50',
   animal: '#795548',
   plant: '#8BC34A',
-  food: '#FFC107',
+  food: '#F59E0B',
   object: '#9E9E9E',
   concept: '#E91E63',
 };
@@ -119,7 +119,7 @@ function CollectionGraph({ unlockedElements }: CollectionGraphProps) {
           id: `e-${link.source}-${link.target}`,
           source: link.source,
           target: link.target,
-          style: { stroke: '#F4A261', strokeWidth: 1.5 },
+          style: { stroke: '#4ADE80', strokeWidth: 1.5 },
         })),
     [discoveredSet],
   );
@@ -217,8 +217,8 @@ function CollectionGraph({ unlockedElements }: CollectionGraphProps) {
               const d = n.data as { discovered: boolean; category: ElementCategory };
               return d.discovered ? (CATEGORY_COLORS[d.category] ?? '#666') : '#444';
             }}
-            maskColor="rgba(26, 26, 46, 0.8)"
-            style={{ background: '#16213e' }}
+            maskColor="rgba(18, 18, 18, 0.8)"
+            style={{ background: '#121212' }}
           />
         </ReactFlow>
 

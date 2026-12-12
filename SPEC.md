@@ -19,17 +19,19 @@
 - Desktop: > 1024px
 
 ### Visuelles Design
-- **Farbpalette**:
-  - Primär: #2D1B4E (Dunkellila)
-  - Sekundär: #4A2C7A (Lila)
-  - Akzent: #F4A261 (Gold-Orange)
-  - Hintergrund: #1A1A2E (Dunkelblau)
-  - Text: #EAEAEA (Hellgrau)
-  - Erfolg: #4CAF50 (Grün)
+- **Farbpalette** (Prof.-Aufner-Hülle der Lernspiele, "Bioluminescent Night"):
+  - Hintergrund: #121212
+  - Flächen: #1E1E1E, erhöht #262626, Linien #3A3A3A
+  - Text: #E0E0E0, gedämpft #9A9A9A
+  - Akzent und Erfolg: #4ADE80 (Digital Fern)
+  - Hinweise: #A7F3D0 (Cyber-Mint)
+  - Warnungen: #F59E0B (Signal Amber)
   - Fehler: #E53935 (Rot)
-- **Typografie**:
-  - Überschriften: "Cinzel", serif
-  - Body: "Nunito", sans-serif
+  - Element-Kategorien behalten ihre eigenen Farben (Spielinhalt)
+- **Typografie** (selbst gehostet):
+  - Überschriften: "Space Grotesk", sans-serif
+  - Body: "Inter", sans-serif
+- **Kopfzeile**: Exportieren, Importieren und Einstellungen als SVG-Symbole (Lucide) mit sichtbarer Beschriftung; unter 720 px nur das Symbol, die Beschriftung bleibt der Name des Knopfs
 - **Effekte**: 
   - Glühen bei Kombination
   - Partikel bei Erfolg
