@@ -103,3 +103,8 @@ Delivered from `feat/vocabulary-spaced-review`, merged and pushed to `main` as `
 - Verified: `npm run lint` 0 warnings, `typecheck`, `test` 67, `build`, `test:e2e` 24/24 (`PW_CHROMIUM_PATH=/usr/bin/chromium`), `npm run audit` (accepted deepmerge exception only). chrome-devtools MCP: Tutorial and badge dialogs appear as `dialog … modal` with the page hidden from the a11y tree, Esc chains Tutorial to the next badge dialog, no console messages.
 - Main `7086b69` pushed; GitHub CI and "Notify Lernspiele site" green. Docs: `SPEC.md` section "Dialoge". No deploy command exists for this repo (manual `dist/` deploy), so nothing was published.
 - linguafusion-android: `.agents/to-do.md` there (merge `9fe0a9e`) lists the WebView check (`showModal` 37, `popover` 114, `closedby` 134 vs. minSdk 24) and the selectors that break on the next pin move (`.modal-overlay` in `shell.ts` back handler and the emulator smoke).
+
+## 2026-12-12: ui-smells fixes merged and released (release agent R4, Peter: "Proceed with release of all ui changes for all projects")
+- Merged `fix/ui-smells-2026-12-11` (95e1d1a) into `main` as `453e132`; npm ci, lint 0, typecheck, 67 tests, `npm run audit` (accepted exceptions only), build; CI green; pushed; fix branch deleted. Audit report: `~/code/ui-smells-alle-bestehenden-uis-gege/reports/LinguaFusion.md`.
+- Released with `npm run release` in `~/code/lernspiele.aufner.org`: release `20261212042307-2610624`, 708 files match SHA-256, 33 game URLs and 1 redirect return HTTP 200, backup `~/lernspiele-backup-20261212042307-2610624.tar.gz`.
+- Two items open for Peter: see the audit report.
