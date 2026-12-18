@@ -107,10 +107,10 @@ function CombinationArea({
         </div>
       )}
 
-      <h3 style={{ marginTop: '2rem', marginBottom: '1rem' }}>Wähle Elemente:</h3>
+      <h3 style={{ marginTop: '2rem', marginBottom: '1rem' }}>Elemente</h3>
       <div className="element-filters">
         <label htmlFor="element-search">Elemente suchen</label>
-        <input id="element-search" type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="Name eingeben…" />
+        <input id="element-search" type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="Suchen" />
         <label htmlFor="element-category">Kategorie</label>
         <select id="element-category" value={category} onChange={event => setCategory(event.target.value)}>
           <option value="all">Alle Kategorien</option>
@@ -143,7 +143,7 @@ function CombinationArea({
             >
               <div className="element-symbol" aria-hidden="true">{element.symbol}</div>
               <div className="element-name">{element.name}</div>
-              {showGeneralHint && <div className="combinable-indicator" aria-hidden="true">✨</div>}
+              {showGeneralHint && <span className="combinable-indicator" aria-hidden="true" />}
             </button>
           );
         })}

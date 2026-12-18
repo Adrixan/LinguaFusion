@@ -103,7 +103,7 @@ function StatsDisplay({ gameState, totalElements, onReset }: StatsDisplayProps) 
           background: 'var(--error)', 
           color: 'white',
           borderRadius: '8px',
-          fontWeight: 'bold'
+          fontWeight: 600
         }}
       >
         Spiel zurücksetzen
