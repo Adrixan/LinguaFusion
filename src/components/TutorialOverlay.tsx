@@ -9,13 +9,13 @@ interface TutorialOverlayProps {
 const tutorialSteps = [
   {
     number: 1,
-    title: 'Willkommen bei LinguaFusion!',
+    title: 'So funktioniert LinguaFusion',
     content: 'Entdecke neue Elemente durch Kombination. Du beginnst mit den 4 Grundelementen: Feuer, Wasser, Erde und Luft.'
   },
   {
     number: 2,
     title: 'Kombiniere Elemente',
-    content: 'Wähle zwei Elemente aus und kombiniere sie, um neue Elemente zu entdecken. Probier zum Beispiel Feuer + Wasser = Dampf! Du kannst auch ein Element mit sich selbst kombinieren, zum Beispiel Wasser + Wasser.'
+    content: 'Wähle zwei Elemente aus und kombiniere sie, um neue Elemente zu entdecken. Probier zum Beispiel Feuer + Wasser = Dampf. Du kannst auch ein Element mit sich selbst kombinieren, zum Beispiel Wasser + Wasser.'
   },
   {
     number: 3,
@@ -30,7 +30,7 @@ const tutorialSteps = [
   {
     number: 5,
     title: 'Sammle Abzeichen',
-    content: 'Entdecke Elemente, löse Rätsel und sammle Abzeichen. Werde der größte Alchemist!'
+    content: 'Entdecke Elemente, löse Rätsel und sammle Abzeichen. Werde der größte Alchemist.'
   }
 ];
 
@@ -101,7 +101,7 @@ function TutorialOverlay({ onComplete, onDismiss }: TutorialOverlayProps) {
             className="submit-btn"
             style={{ flex: 1 }}
           >
-            {currentStep === tutorialSteps.length - 1 ? 'Loslegen!' : 'Weiter'}
+            {currentStep === tutorialSteps.length - 1 ? 'Loslegen' : 'Weiter'}
           </button>
         </div>
     </Modal>
