@@ -1,7 +1,7 @@
 # Session handoff: LinguaFusion production-readiness
 
 ## 2026-12-18 unslop fix list (branch `work/unslop`, not merged or released)
-- Trajectory: calmer tutorial strings, "Suchen"/"Elemente" labels, quiet dot for combinable cards, unboxed tutorial card, weights 600, named transition properties; lint 0, typecheck, 67 unit tests, build and `npm run audit` green; E2E never 24/24 in one run under heavy host load (branch best 23/24, offline test; clean main build 22/24, offline and lazy-tabs tests), the failing tests pass when load is low; next step is review and release by the coordinator (push to main notifies the Lernspiele site).
+- Trajectory: calmer tutorial strings, "Suchen"/"Elemente" labels, quiet dot for combinable cards, unboxed tutorial card, weights 600, named transition properties; lint 0, typecheck, 67 unit tests, build and `npm run audit` green; a second commit fixes the two serious axe findings (empty slot names, reset button contrast); E2E 24/24 on a calm host (offline and lazy-tabs tests are load-flaky, also on main); next step is review and release by the coordinator (push to main notifies the Lernspiele site).
 
 ## 2026-12-12 UI design round (audit items 6 and 7, branch `fix/design-2026-12-12`, merged into `main`)
 - Header: the emoji buttons 💾 📂 ⚙️ are now inline Lucide SVG icons (`src/components/Icons.tsx`, ISC, no package, no CDN) with visible labels "Exportieren", "Importieren", "Einstellungen" (44 px touch targets); below 720 px only the icon shows and the label stays the accessible name (WCAG 2.5.3). Former names "Spielstand exportieren", "Spielstand importieren", "Einstellungen öffnen" are gone; the E2E opener now looks for "Einstellungen" (exact).

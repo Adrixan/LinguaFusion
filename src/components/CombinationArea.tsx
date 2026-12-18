@@ -20,7 +20,7 @@ function Slot({ element, index, onRemove }: { element: Element | null; index: nu
       className={`combination-slot ${element ? 'filled' : ''}`}
       onClick={() => onRemove(index)}
       disabled={!element}
-      aria-label={element ? `${element.name} aus Slot ${index + 1} entfernen` : `Slot ${index + 1} ist leer`}
+      aria-label={element ? `${element.name} aus Slot ${index + 1} entfernen` : `Element: Slot ${index + 1} ist leer`}
     >
       <div className="element-symbol" aria-hidden="true">{element ? element.symbol : '+'}</div>
       <div className="element-name">{element ? element.name : 'Element'}</div>
